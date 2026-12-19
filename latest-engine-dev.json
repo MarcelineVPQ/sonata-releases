@@ -1,22 +1,22 @@
 {
   "channel": "dev",
   "name": "sonata-engine",
-  "version": "0.2.16-dev.1",
-  "tag": "engine-v0.2.16-dev.1",
+  "version": "0.2.17-dev.1",
+  "tag": "engine-v0.2.17-dev.1",
   "prerelease": true,
   "protocol": 2,
   "python": "3.14",
   "platform": "linux-x86_64",
-  "file": "sonata-engine-0.2.16-dev.1-linux-x86_64.tar.gz",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/engine-v0.2.16-dev.1/sonata-engine-0.2.16-dev.1-linux-x86_64.tar.gz",
-  "size": 3686600,
-  "sha256": "362cfa28e9991bfd107276d722a00c9465bfd3581db5d9f49a15d67f68f5602b",
-  "sig": "iv6kHP89K23lQ2Jev0rI8h2+44/m8XW8Q53Sjn9kWccVw2ah28yqT7M9e+deSBAfoMAMt9VewdSm1zRnlpIMAw==",
+  "file": "sonata-engine-0.2.17-dev.1-linux-x86_64.tar.gz",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/engine-v0.2.17-dev.1/sonata-engine-0.2.17-dev.1-linux-x86_64.tar.gz",
+  "size": 3690379,
+  "sha256": "2832847506974cb7e2ada7a6aec8b8e23b286587baad14d34d98d7e5a425c122",
+  "sig": "JdJFlPZIQUfjKD+0/SQNCPAwtHvRq040dKozAY6F1xuTxDE6WSrpfF8u8HqYLzPzBp1bTT5iNUaHfJqe57mJDw==",
   "key": "MCowBQYDK2VwAyEAo6A58PmODt4/8+9fga0sDbKb4BP3OCu8zBuryOy9gQc=",
   "licence": {
     "version": "draft-1",
     "sha256": "b7aa2dc8ac837311238104f60fe08f715d111464a8b5456300c614b4ecfda5e0"
   },
-  "released": "2026-12-19T06:57:45Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/engine-v0.2.16-dev.1"
+  "released": "2026-12-19T07:07:45Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/engine-v0.2.17-dev.1"
 }
