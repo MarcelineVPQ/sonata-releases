@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.145-dev.1",
-  "file": "sonata-0.15.145-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.145-dev.1/sonata-0.15.145-dev.1-x86_64.AppImage",
-  "sha512": "fe61a1b0d2aa397b541105b35d95d6753ab6f40e4187f5cd5c076e8085880ffe111d9db721cc320b8b0b292901797fb3184c347b8e55020030cab90a654e1048",
-  "size": 129370573,
-  "date": "2026-12-20T16:32:53Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.145-dev.1",
-  "notes": "### Added\n- **Every instrument of a song, in its own named row.** After a song plays to its end, Sonata writes the whole\n  recording out note by note, by instrument, in the background with engine 0.2.41: violin, viola, cello, French horn,\n  flute, timpani on a symphony; clean and distorted guitar, synth pad and bass on a rock song. The next time the song\n  plays, the band shows one row per instrument it really uses, named, crossing the same hit line as the drums. The\n  rows replace the estimated guitar, keys, other and bass rows; the drum lanes stay. Development builds.\n- It runs while you listen and pauses whenever the look-ahead falls behind, so word timing comes first.\n- Every song gets it, not only first plays: a song already learned is recorded to its end once more for its band.\n- The model is MuScriptor large, which you download yourself from Hugging Face (`model.safetensors` and\n  `config.json` into Downloads). Sonata copies it into the helper's models folder, checking its size and SHA-256.\n  Your downloaded files stay where they are.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.145-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.146-dev.1",
+  "file": "sonata-0.15.146-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.146-dev.1/sonata-0.15.146-dev.1-x86_64.AppImage",
+  "sha512": "44435041b07adac1c626f840bed624a9e18a156065cfaf5011c68aa22b5e994575c1eefb472b955ef2d590751d4e3e1c3daf5c5b7f109ba116c7f6d05e05704e",
+  "size": 129370143,
+  "date": "2026-12-20T16:53:07Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.146-dev.1",
+  "notes": "### Fixed\n- **No notes on the staff after the helper updated itself.** When the engine updated while a song played, its files\n  were replaced and the old engine's folder removed, but the running helper kept going on the old engine. The parts it\n  had not loaded yet, the sheet notes among them, then failed without a word, so every first play after the update\n  showed no notes. Now the next song starts the helper on the new engine.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.146-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
