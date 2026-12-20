@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.137-dev.1",
-  "file": "sonata-0.15.137-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.137-dev.1/sonata-0.15.137-dev.1-x86_64.AppImage",
-  "sha512": "eb777973bc7082901d80ce3cc6a8df9ef5d85baa5af2682528617e5fc3bef13fd8059acfbe5878a810de25ee227300fc6ea2c11282766afe7e07fb21b87ad221",
-  "size": 129353753,
-  "date": "2026-12-20T05:19:19Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.137-dev.1",
-  "notes": "### Fixed\n- **The drum lanes' hit line sat left of the notes' playhead**, so a drum hit and the word sung with it crossed the\n  line at different places. The lanes' hit line now sits exactly under the staff's playhead: vocals and drums hit\n  the same line at the same moment.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.137-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.138-dev.1",
+  "file": "sonata-0.15.138-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.138-dev.1/sonata-0.15.138-dev.1-x86_64.AppImage",
+  "sha512": "b640ad5d8085b90008043417f02400e0cea1199ed9861decaf775b8f0d6440d30300d4793b4ac1346e1432ffcec05ff41fe2dc914020f210e25b09961fcabf36",
+  "size": 129353829,
+  "date": "2026-12-20T05:34:44Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.138-dev.1",
+  "notes": "### Changed\n- **Every song gets its whole drum and bass line, not just first plays.** A song Sonata had already learned only\n  picked up drums in the few stretches it was still refining, so most songs showed no lanes or only patches. Now any\n  song without its complete drum line (learned, Apple word-timed, instrumental) plays with the look-ahead until it\n  has one: the drums and bass stream in ahead of the hit line from the first second, and once a play reaches the end\n  the line is saved complete and later plays start with no delay. The status line says \"learning its drums and bass\".\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.138-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
