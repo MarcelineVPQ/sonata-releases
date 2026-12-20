@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.146-dev.1",
-  "file": "sonata-0.15.146-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.146-dev.1/sonata-0.15.146-dev.1-x86_64.AppImage",
-  "sha512": "44435041b07adac1c626f840bed624a9e18a156065cfaf5011c68aa22b5e994575c1eefb472b955ef2d590751d4e3e1c3daf5c5b7f109ba116c7f6d05e05704e",
-  "size": 129370143,
-  "date": "2026-12-20T16:53:07Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.146-dev.1",
-  "notes": "### Fixed\n- **No notes on the staff after the helper updated itself.** When the engine updated while a song played, its files\n  were replaced and the old engine's folder removed, but the running helper kept going on the old engine. The parts it\n  had not loaded yet, the sheet notes among them, then failed without a word, so every first play after the update\n  showed no notes. Now the next song starts the helper on the new engine.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.146-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.147-dev.1",
+  "file": "sonata-0.15.147-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.147-dev.1/sonata-0.15.147-dev.1-x86_64.AppImage",
+  "sha512": "f63bfc56deda347f143c402654aef0ea220f09660780c89e20ba3bfaa7d55e89b96878c9f659ae7f31d2963a0f5d1b480cafc733d3dc0ca67d54783864cf16a0",
+  "size": 129370389,
+  "date": "2026-12-20T17:32:18Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.147-dev.1",
+  "notes": "### Fixed\n- **A learned song's drum-line stream now ends with its song.** Left open, it kept the helper's one job slot taken until\n  Sonata decided the helper had hung and stopped it in the middle of the next song.\n- **The gaming pause clears when the game ends**, and a job asked for while the helper was quitting gets a fresh helper\n  instead of failing with the old one.\n- **The band pass stops the moment a game starts** (engine 0.2.42) and never starts during one; a later play writes\n  that song out.\n- **No helper starts while the engine is being installed or updated**, and an automatic engine update waits until the\n  helper has no work, so it never cuts a song's work short.\n- **A restarted helper's first song gets its notes and singers.** A helper started again (an idle quit, an update)\n  sent its first stream without asking for them.\n- **The last song's final message can no longer blank the new song's band lanes.**\n- **A file of your own named `Sonata.AppImage` is never deleted.** Sonata makes its menu link only where the name is\n  free or already its link; otherwise the menu runs the versioned file.\n- **A failed engine update says why.** The message gives the engine's own error and Settings → Precise timing →\n  Repair, instead of a temporary path that was gone by the time it was read.\n- The Studio's Sheet notes tile logs each click and what it changed.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.147-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
