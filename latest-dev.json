@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.138-dev.1",
-  "file": "sonata-0.15.138-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.138-dev.1/sonata-0.15.138-dev.1-x86_64.AppImage",
-  "sha512": "b640ad5d8085b90008043417f02400e0cea1199ed9861decaf775b8f0d6440d30300d4793b4ac1346e1432ffcec05ff41fe2dc914020f210e25b09961fcabf36",
-  "size": 129353829,
-  "date": "2026-12-20T05:34:44Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.138-dev.1",
-  "notes": "### Changed\n- **Every song gets its whole drum and bass line, not just first plays.** A song Sonata had already learned only\n  picked up drums in the few stretches it was still refining, so most songs showed no lanes or only patches. Now any\n  song without its complete drum line (learned, Apple word-timed, instrumental) plays with the look-ahead until it\n  has one: the drums and bass stream in ahead of the hit line from the first second, and once a play reaches the end\n  the line is saved complete and later plays start with no delay. The status line says \"learning its drums and bass\".\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.138-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.139-dev.1",
+  "file": "sonata-0.15.139-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.139-dev.1/sonata-0.15.139-dev.1-x86_64.AppImage",
+  "sha512": "43ad9de6045e4fe179b6af06504d4d33f638ad80358d154bfbe33ef2ae1235df1a1c7f577570e811116f55f0c3e0966231ebbe6c18892b9a26b4a4b6988124bf",
+  "size": 129357971,
+  "date": "2026-12-20T05:48:07Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.139-dev.1",
+  "notes": "### Added\n- **Rhythm, Lead and Keys lanes under the bass** (engine 0.2.35). Rhythm shows the guitar's chords as named blocks\n  (G, Em, A♭5 for a power chord) as long as each is played; Lead shows its single-note lines and solos as bars by\n  pitch; Keys shows the piano's chords and melody. All cross the same hit line as the drums, bass and vocals, and come\n  to every song the same way the drums do.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.139-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
