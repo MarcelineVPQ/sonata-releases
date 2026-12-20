@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.130-dev.1",
-  "file": "sonata-0.15.130-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.130-dev.1/sonata-0.15.130-dev.1-x86_64.AppImage",
-  "sha512": "d7be66d7f84d4fd5cfa0c05ba6e4ebb9f62ddf851e197def054b134afaaf48cc7057c1d7311a9918670d95c1f4eaba02a1eba5f0015d8723abb7159bc5e50ff2",
-  "size": 129340341,
-  "date": "2026-12-20T03:56:31Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.130-dev.1",
-  "notes": "### Added\n- **Sonata ships its own typefaces for the genre looks**, each with its full range of weights, so a genre no longer depends on the fonts a PC has: punk in a distressed, gritty face (Rubik Dirt), hip-hop wide and heavy (Archivo), metal tall and condensed (Big Shoulders Display), rock a condensed poster face (Oswald), pop rounded (Nunito), soul an elegant italic serif (Playfair Display), electronic a futuristic face (Orbitron) and folk a warm serif (Fraunces). Listed in About → Credits.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.130-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.131-dev.1",
+  "file": "sonata-0.15.131-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.131-dev.1/sonata-0.15.131-dev.1-x86_64.AppImage",
+  "sha512": "2915870a061fc18393a52297949a00696f5506426258d7ab64286266cefcadf9fcf7ae83c81f56396c3294179cb4308b596bc6b8292cca74398902b6674da528",
+  "size": 129349689,
+  "date": "2026-12-20T04:32:17Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.131-dev.1",
+  "notes": "### Added\n- **Drum lanes under the notes band**: the band's first player. Cymbals, snare and kick each get a lane; their\n  hits roll in from the right onto a hit line, and each lane's pad flashes on the hit, on the same clock as the\n  lyrics. A first play shows the drums as look-ahead hears them (needs engine 0.2.30); Sonata keeps each song's\n  hits, so later plays have the lanes from the start. Idle cost: none while paused or hidden; playing, one timer\n  per hit and the lanes' own scroll animation.\n- **Who's singing, named above the first sung line**: a band's lead singer (Green Day: Billie Joe Armstrong), a\n  solo artist by their own name. It comes from the artist's name alone, so it works on any player: MusicBrainz's\n  band members marked \"lead vocals\", or Wikidata's members who sing when MusicBrainz names none. Each artist is\n  looked up once and kept on this PC. Songs with featured singers keep their names from the voices heard.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.131-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
