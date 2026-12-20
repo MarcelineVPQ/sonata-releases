@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.154-dev.1",
-  "file": "sonata-0.15.154-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.154-dev.1/sonata-0.15.154-dev.1-x86_64.AppImage",
-  "sha512": "3199099396e401fe600d6c1254c85e6b7d5a668fc47d7ab5aec228469fc1bcd93b821db203a94a8f750b3288221d39ebde9afa983bf89c81cc1431ec901e2fec",
-  "size": 129382606,
-  "date": "2026-12-20T18:45:47Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.154-dev.1",
-  "notes": "### Fixed\n- **A song whose band was cut short gets it on its next play.** Writing out a song's band takes a minute or two after\n  the song ends; an update in that time (it restarts the helper) cut it short, and the song only tried again after\n  another whole play. When the song comes on now and its recording from before is kept, its band is written out at\n  once, as it plays, so its tab and chords appear during that play.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.154-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.155-dev.1",
+  "file": "sonata-0.15.155-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.155-dev.1/sonata-0.15.155-dev.1-x86_64.AppImage",
+  "sha512": "c35f760e02b1bec2b84df54fd20f064c57e0fa51693b9d6b052c4eedbbc72840782717371a8f5b0f2822e2a06f772f59fcd3eb29f9a4f94295171fcf0769be47",
+  "size": 129382447,
+  "date": "2026-12-20T18:49:21Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.155-dev.1",
+  "notes": "### Added\n- **Bass and lead guitar as tab from the first play.** On a song played for the first time, the bass and the guitar's\n  single-note lines heard ahead by the look-ahead were bars placed by pitch, and tab came only once the whole band was\n  written out after the song. They now draw as tab as they come in: the bass on its four strings, the lead guitar on\n  six. Once the band is written out it replaces them with the whole song's tab.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.155-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
