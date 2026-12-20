@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.151-dev.1",
-  "file": "sonata-0.15.151-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.151-dev.1/sonata-0.15.151-dev.1-x86_64.AppImage",
-  "sha512": "49d123b0fceb5570a599036db23eb70928cfc03715a4acf1c4231df52575b4555ad9fd96ccbebc551e169f7b1f29adf46eb77b063180e62bbd39dd177deec270",
-  "size": 129378284,
-  "date": "2026-12-20T18:19:27Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.151-dev.1",
-  "notes": "### Added\n- **Guitar and bass show as tab in the band.** Once a song's band is written out, its guitars and bass are drawn the way\n  players read them: one line per string, the highest on top, and each note's fret number on its string as it scrolls\n  under the playhead. The frets are the ones a player would use: the hand stays in place, a chord's notes each on their\n  own string, and an open string when it's the near choice. A string lights up for as long as its note rings, so you can\n  follow along and play the song.\n\n### Fixed\n- **No more two identical instrument rows.** When the band writes one instrument out twice under two names (a synth as\n  both \"synth pad\" and \"synth strings\"), the copy is folded into one row.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.151-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.152-dev.1",
+  "file": "sonata-0.15.152-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.152-dev.1/sonata-0.15.152-dev.1-x86_64.AppImage",
+  "sha512": "5258ed06bc4bd3cd99fd466ea7ee6e8514ae06436c4316854942f7c17584bf2b63bbf4c24eff3c0e6f50265f286f9e82208df65d478f57b117912f165ba835b4",
+  "size": 129378358,
+  "date": "2026-12-20T18:22:56Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.152-dev.1",
+  "notes": "### Fixed\n- **A song with no lyrics shows its instruments.** 0.15.150 recorded the band of such a song, but the band only showed\n  its lanes beside notes or a pitch line, and a song without lyrics has neither. The lanes now show under the empty\n  staff as the song is heard.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.152-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
