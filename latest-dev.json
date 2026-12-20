@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.160-dev.1",
-  "file": "sonata-0.15.160-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.160-dev.1/sonata-0.15.160-dev.1-x86_64.AppImage",
-  "sha512": "19b640a9612518801bfdbe17580ef4487f188ad69c7427bd776883ab3fb3c342c659d0d5cb0c340a8eaa6247407764adcbb3b80ad5fb76bcdbce757c40485303",
-  "size": 129386674,
-  "date": "2026-12-20T19:14:46Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.160-dev.1",
-  "notes": "### Changed\n- **On a first play the guitar shows the chords it plays, named, instead of tab.** 0.15.156 drew each chord heard on\n  a first play as its textbook shape on the strings, which is not what the guitarist plays. The guitar row now names the\n  chords it is heard playing (C, G, Am) with its single-note lines, and turns to tab once its real notes are written\n  out. The bass stays tab on a first play: it plays one note at a time, and its notes are read directly.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.160-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.161-dev.1",
+  "file": "sonata-0.15.161-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.161-dev.1/sonata-0.15.161-dev.1-x86_64.AppImage",
+  "sha512": "3cf9cb9c0455474063ea22a18f5f96aa51d6cf1857ae7b1445b05f4cb6c85f41de23f4cde90601c050c54f53a9143dc899a4ec7fa220737b4e061961f9d50393",
+  "size": 129386725,
+  "date": "2026-12-20T19:17:09Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.161-dev.1",
+  "notes": "### Fixed\n- **A song replayed right after its first play no longer says \"First play\" again.** When another song started before\n  the helper reached the first play's notes, that waiting work was dropped as an old song's, even when the song came\n  straight back on screen (Real World, Marcy 2026-12-20). The work of the song on screen is now always kept.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.161-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
