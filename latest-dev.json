@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.161-dev.1",
-  "file": "sonata-0.15.161-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.161-dev.1/sonata-0.15.161-dev.1-x86_64.AppImage",
-  "sha512": "3cf9cb9c0455474063ea22a18f5f96aa51d6cf1857ae7b1445b05f4cb6c85f41de23f4cde90601c050c54f53a9143dc899a4ec7fa220737b4e061961f9d50393",
-  "size": 129386725,
-  "date": "2026-12-20T19:17:09Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.161-dev.1",
-  "notes": "### Fixed\n- **A song replayed right after its first play no longer says \"First play\" again.** When another song started before\n  the helper reached the first play's notes, that waiting work was dropped as an old song's, even when the song came\n  straight back on screen (Real World, Marcy 2026-12-20). The work of the song on screen is now always kept.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.161-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.162-dev.1",
+  "file": "sonata-0.15.162-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.162-dev.1/sonata-0.15.162-dev.1-x86_64.AppImage",
+  "sha512": "5b89b7b207f263581188e454aba329d6269acdc68688905e4784eff1d4c9e7c6694941f9d2a5047812f3cb20ba7c40b0bcab1f38cab3e50a569c1ab361b2c352",
+  "size": 129386719,
+  "date": "2026-12-20T19:48:00Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.162-dev.1",
+  "notes": "### Added\n- **Bar lines behind the band.** With engine 0.2.44, Sonata hears the song's beats and the first beat of each bar as\n  it plays: a stronger line at each bar's start and a faint one on each beat run behind every lane, so the drums,\n  chords and tab line up to the music's own grid. They are kept per song, so later plays show them too.\n- **Chords named in full.** The band's chord rows read the whole chord, as players write it (Fm7, B♭sus4, E♭maj7,\n  A5), not only major or minor. Engine 0.2.44's chord reader is right far more often on a first play.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.162-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
