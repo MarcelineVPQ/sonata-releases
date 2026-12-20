@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.156-dev.1",
-  "file": "sonata-0.15.156-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.156-dev.1/sonata-0.15.156-dev.1-x86_64.AppImage",
-  "sha512": "5c82254c545a48115323a9ef36343e8329da7dedf9079177a3933b096f9c389616fd20cdc7026becc7433fbf9d1d8d99b833222ce8b3a140e567a08c4dcc32a8",
-  "size": 129382651,
-  "date": "2026-12-20T18:53:29Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.156-dev.1",
-  "notes": "### Changed\n- **The band looks the same on a first play as once it is written out.** A first play had its own rows (Bass, Rhythm,\n  Lead, Keys, Other as bars and blocks) and a written-out song had others (named instruments, tab, named chords). Now\n  there is one band: on a first play, what the look-ahead hears fills the same named instrument rows. A guitar and the\n  bass are always tab (a chord the guitar plays shows as its usual shape on the strings, an E as 0 2 2 1 0 0, an F as\n  the barre 1 3 3 2 1 1); keys, synth, strings and horns always show their named chords and lines. Once the whole band\n  is written out, its notes take over in those rows.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.156-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.157-dev.1",
+  "file": "sonata-0.15.157-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.157-dev.1/sonata-0.15.157-dev.1-x86_64.AppImage",
+  "sha512": "feda8e80254c87f9d70748200f95fe3a576c1a8014f7127753967b660df2c6c24471d7b819b772c2fc299a1088f7df2ac80b60ace0901ac1e186242ce490d1f2",
+  "size": 129382621,
+  "date": "2026-12-20T18:57:09Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.157-dev.1",
+  "notes": "### Changed\n- **A second of quiet between songs.** When a song ends by itself, its last notes play out, then the next song waits a\n  second before it starts, instead of starting the instant the old one stops. A skip still changes song at once.\n\n### Fixed\n- **Why an ending was taken for a skip is now logged.** Some songs that ended by themselves were treated as skips,\n  and their last fraction of a second was cut. The log now says where the old song was when the player changed\n  songs, so the next such ending shows why.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.157-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
