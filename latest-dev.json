@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.148-dev.1",
-  "file": "sonata-0.15.148-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.148-dev.1/sonata-0.15.148-dev.1-x86_64.AppImage",
-  "sha512": "c9bb7d99f5ca936482cc986c12491eeb9c29a03826a3ef05086410e93478d9403af32958f667a8e6de0fffa01a9fc207dc4a19922a76d1be7da2d4a3b0cca468",
-  "size": 129370414,
-  "date": "2026-12-20T17:43:20Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.148-dev.1",
-  "notes": "### Fixed\n- **The band pass no longer pauses precise timing.** It runs in its own process under the helper, which the guard did\n  not count as Sonata's: it took it for another program using the graphics card, paused precise timing for half a\n  minute and cancelled the pass, and the next song started with no notes. Every process under the helper is now\n  Sonata's own, for the guard and for the graphics card meter.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.148-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.149-dev.1",
+  "file": "sonata-0.15.149-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.149-dev.1/sonata-0.15.149-dev.1-x86_64.AppImage",
+  "sha512": "36295cea2c1874dfd003da0e4dd9d6cb51e9bf7fbe0cbf309f647e000023d05be6cf1467542dc1b76558cd53e8128d798236aa71f2059be5d73cffcb79da676a",
+  "size": 129370212,
+  "date": "2026-12-20T17:56:56Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.149-dev.1",
+  "notes": "### Fixed\n- **The montage finds photos for more artists.** It matched an artist only by the Apple Music ID on their Wikidata\n  entry, which newer artists often lack. It now also follows MusicBrainz: the artist whose Apple Music link is that\n  exact ID, then their own Wikidata link. Still by identifier only, never by name, so it never shows someone else with\n  the same name. Songs that found nothing before are asked again.\n- **MusicBrainz no longer answers \"too busy\".** Liner notes and singer names each asked it through their own queue,\n  together twice the rate it allows. Every request to it (and to Wikidata, Wikipedia and setlist.fm) now shares one\n  polite queue.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.149-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
