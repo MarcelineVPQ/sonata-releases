@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.141-dev.1",
-  "file": "sonata-0.15.141-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.141-dev.1/sonata-0.15.141-dev.1-x86_64.AppImage",
-  "sha512": "3ad7c7a8b6453b0d12977e14e640b33704b7b51d2abcd08c37b82eb31dc6c32e2f38ee1f58e918c9bad650d8f9ad8647bce65b106ba3a38e089dcdb2b4e97e03",
-  "size": 129357875,
-  "date": "2026-12-20T15:08:51Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.141-dev.1",
-  "notes": "### Fixed\n- **Lines the aligner missed (a backing vocal under the lead) never lit on a learned song.** Since 0.15.138 a learned\n  song streams for its drums and band; while any stream ran, the view lit a missed line's words only as the stream\n  measured them, but those streams sent no words. Now only a stream whose words reach the view does that, and a\n  learned song streamed for its notes takes the stream's words for its missed lines (heard and placed as they are\n  sung, instead of a guess).\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.141-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.142-dev.1",
+  "file": "sonata-0.15.142-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.142-dev.1/sonata-0.15.142-dev.1-x86_64.AppImage",
+  "sha512": "89a681a14d9f7f3c984e0ad7b42a73e3878536302f48701ac6d10a3027629640e5d122f91855050813172d503f5f12161ef8f7c06efac58ac0e68c33d4ecdb90",
+  "size": 129358180,
+  "date": "2026-12-20T15:47:20Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.142-dev.1",
+  "notes": "### Added\n- **The band names its instruments** (engine 0.2.38). Sonata listens to each band part and keeps, per song, which\n  instruments play in it: an instrument counts once it plays at least 8 s of the song, and gets its own name (Flute,\n  Trumpet, Hammond organ...) only when it is clearly that one, else its family (Brass, Strings, Winds, Synth pad,\n  Bells). The keys row takes its instrument's name; the Other row splits into one row per instrument the song really\n  has, each note and chord in the row of the instrument playing at that moment. Kept per song like the drums, so\n  every later play shows them too.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.142-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
