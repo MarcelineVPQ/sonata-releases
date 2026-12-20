@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.132-dev.1",
-  "file": "sonata-0.15.132-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.132-dev.1/sonata-0.15.132-dev.1-x86_64.AppImage",
-  "sha512": "180cb3718829eeaf721ff4aba5ab73f462a310e9c020e4056c0c1a4e89fb23ef1367ad01facbc82b8121ef4bef32fd32c03096cba1f9b0b8e590fb48f09dd164",
-  "size": 129349840,
-  "date": "2026-12-20T04:46:13Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.132-dev.1",
-  "notes": "### Added\n- **Sonata learns each singer's voice and knows it by ear.** Every song you play to the end teaches the engine the\n  lead singer's voice under the name Sonata found for the artist. On later songs the voice is matched by ear, so a\n  singer is named from how they sound, also on another artist's song or as a guest. Needs Precise timing engine\n  0.2.31 or newer; older engines keep the name from the artist alone.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.132-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.133-dev.1",
+  "file": "sonata-0.15.133-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.133-dev.1/sonata-0.15.133-dev.1-x86_64.AppImage",
+  "sha512": "91a22e91d75aae2fc59f6cf9cde4a946f66c6d21037bc1ac66492d8170a9df158d676649c0b629bf1ec6b1739ee61662a352a8e6f38c8263b03981c8644bcaff",
+  "size": 129349829,
+  "date": "2026-12-20T04:55:15Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.133-dev.1",
+  "notes": "### Fixed\n- **Drum lanes on songs Sonata already knows.** Only first plays (look-ahead) brought drum hits, so a song played\n  before showed no lanes. The parts of the song separated for its sheet notes now bring the drum hits too, and they\n  are kept for every later play. Needs Precise timing engine 0.2.32 or newer.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.133-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
