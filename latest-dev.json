@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.149-dev.1",
-  "file": "sonata-0.15.149-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.149-dev.1/sonata-0.15.149-dev.1-x86_64.AppImage",
-  "sha512": "36295cea2c1874dfd003da0e4dd9d6cb51e9bf7fbe0cbf309f647e000023d05be6cf1467542dc1b76558cd53e8128d798236aa71f2059be5d73cffcb79da676a",
-  "size": 129370212,
-  "date": "2026-12-20T17:56:56Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.149-dev.1",
-  "notes": "### Fixed\n- **The montage finds photos for more artists.** It matched an artist only by the Apple Music ID on their Wikidata\n  entry, which newer artists often lack. It now also follows MusicBrainz: the artist whose Apple Music link is that\n  exact ID, then their own Wikidata link. Still by identifier only, never by name, so it never shows someone else with\n  the same name. Songs that found nothing before are asked again.\n- **MusicBrainz no longer answers \"too busy\".** Liner notes and singer names each asked it through their own queue,\n  together twice the rate it allows. Every request to it (and to Wikidata, Wikipedia and setlist.fm) now shares one\n  polite queue.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.149-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.150-dev.1",
+  "file": "sonata-0.15.150-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.150-dev.1/sonata-0.15.150-dev.1-x86_64.AppImage",
+  "sha512": "07233270ad0be5bd8048306b442d8b72bc353fbce432c13bc3583c850819e06aa39da012cfb525b3832c8bc95bfee675808dd0c10564dda38dff28381aab81ba",
+  "size": 129370303,
+  "date": "2026-12-20T18:06:39Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.150-dev.1",
+  "notes": "### Fixed\n- **A song with no lyrics still gets its band.** Its drums, bass and other instruments were skipped, because the band's\n  recording was cut along the lyrics and there were none. Such a song is now recorded in 30-second stretches, so its\n  instruments show and its whole band is written out like any other song's.\n- **The last song's notes no longer stay on the staff.** When the next song had nothing to draw (no lyrics, for\n  example), the staff hit an error before clearing and kept the previous song's notes and words. Broken since\n  0.15.50.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.150-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
