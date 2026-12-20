@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.164-dev.1",
-  "file": "sonata-0.15.164-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.164-dev.1/sonata-0.15.164-dev.1-x86_64.AppImage",
-  "sha512": "8290bc1be1f42500a303eb0a48ca42561dd397a83a6430c1f58b56ab950e0fbf89fe4818f94f9efa354465b3ee71bb88ea62dadedfb91d1ad7ac307ee7d75360",
-  "size": 129386699,
-  "date": "2026-12-20T22:18:59Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.164-dev.1",
-  "notes": "### Fixed\n- **Learn → Up Next starts with the next song.** It replayed the song playing now first; it now goes straight to\n  the next one and learns the songs after it.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.164-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.165-dev.1",
+  "file": "sonata-0.15.165-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.165-dev.1/sonata-0.15.165-dev.1-x86_64.AppImage",
+  "sha512": "eb98e84063de11050fd4f53a087a2603fe056b2cfa86ba6ce973675979f2c0735986dd4635263e1cbdaeec6ec152a460f0c27c43027be7845b77ed3429f10c23",
+  "size": 129386810,
+  "date": "2026-12-20T22:24:14Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.165-dev.1",
+  "notes": "### Added\n- **A Learn panel in the Studio**, in the space under the song's buttons: This song, This album and Up Next, each\n  one press. While Sonata learns, the panel says so plainly: a pulsing \"Speakers muted while Sonata learns\", which\n  song of how many, the song it's on, and a Stop learning button. The speed knob shows 1× for now; 2× joins it once\n  it's measured to learn as well as 1×.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.165-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
