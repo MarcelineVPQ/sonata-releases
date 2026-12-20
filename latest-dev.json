@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.133-dev.1",
-  "file": "sonata-0.15.133-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.133-dev.1/sonata-0.15.133-dev.1-x86_64.AppImage",
-  "sha512": "91a22e91d75aae2fc59f6cf9cde4a946f66c6d21037bc1ac66492d8170a9df158d676649c0b629bf1ec6b1739ee61662a352a8e6f38c8263b03981c8644bcaff",
-  "size": 129349829,
-  "date": "2026-12-20T04:55:15Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.133-dev.1",
-  "notes": "### Fixed\n- **Drum lanes on songs Sonata already knows.** Only first plays (look-ahead) brought drum hits, so a song played\n  before showed no lanes. The parts of the song separated for its sheet notes now bring the drum hits too, and they\n  are kept for every later play. Needs Precise timing engine 0.2.32 or newer.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.133-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.134-dev.1",
+  "file": "sonata-0.15.134-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.134-dev.1/sonata-0.15.134-dev.1-x86_64.AppImage",
+  "sha512": "c725eb68ef8023271b47a065222f2838a598ba233d0c9be8d807714ca0686b545c4f4bcda9b755c4296949ae34b55d1bffa09dc411469ecdba07e90263aeb543",
+  "size": 129353888,
+  "date": "2026-12-20T05:01:35Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.134-dev.1",
+  "notes": "### Fixed\n- **Every song gets its drum line.** A song with nothing left to measure (Apple's own word timing, or learned\n  already) never brought drum hits. Now any song with no drum hits kept is recorded for its drums only: each part is\n  separated as it plays and its hits go straight to the lanes, then kept for every later play. Word timing, the song\n  clock and look-ahead are untouched. Needs Precise timing engine 0.2.32 or newer.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.134-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
