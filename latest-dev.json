@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.143-dev.1",
-  "file": "sonata-0.15.143-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.143-dev.1/sonata-0.15.143-dev.1-x86_64.AppImage",
-  "sha512": "d572154b94fe238a6d0338e6eec2eb129e39f2fc0358ce601a3b47867e36e7165a0b3cc216ae303692945233c6ce9540032fe166eb4f028065bc5d918cdca2a9",
-  "size": 129366226,
-  "date": "2026-12-20T15:54:47Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.143-dev.1",
-  "notes": "### Fixed\n- **0.15.142's studio window would not open** (only the small lyrics window showed): its new band-instruments file\n  was missing from the packaged app, so the lyrics window failed while loading. A gate now checks that every file the\n  app's windows load is packaged.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.143-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.144-dev.1",
+  "file": "sonata-0.15.144-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.144-dev.1/sonata-0.15.144-dev.1-x86_64.AppImage",
+  "sha512": "702c85fcf94516998cc8d31f554a75a9b61d3b248c528573b62866f3299dd95eeb2991f94bc2c23b243ec654137c8f851357a9cf32d68dc2e79121c8b3739c44",
+  "size": 129366210,
+  "date": "2026-12-20T16:08:14Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.144-dev.1",
+  "notes": "### Changed\n- **Every band part's notes go to the row of the instrument playing them.** The separator's guitar and piano parts\n  carry whatever sounds like them: on an orchestra the cellos land in the guitar part and a horn in the piano part.\n  Now, when Sonata heard another instrument in a part at a note's time, that note and chord go to the instrument's\n  own row (Cello, French horn...), shared by the parts; a part's own kind (guitar; piano, organ, synth pad) stays in\n  its row. With engine 0.2.40 a part that is not playing no longer shows single notes made from other instruments'\n  leakage.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.144-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
