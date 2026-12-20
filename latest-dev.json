@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.162-dev.1",
-  "file": "sonata-0.15.162-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.162-dev.1/sonata-0.15.162-dev.1-x86_64.AppImage",
-  "sha512": "5b89b7b207f263581188e454aba329d6269acdc68688905e4784eff1d4c9e7c6694941f9d2a5047812f3cb20ba7c40b0bcab1f38cab3e50a569c1ab361b2c352",
-  "size": 129386719,
-  "date": "2026-12-20T19:48:00Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.162-dev.1",
-  "notes": "### Added\n- **Bar lines behind the band.** With engine 0.2.44, Sonata hears the song's beats and the first beat of each bar as\n  it plays: a stronger line at each bar's start and a faint one on each beat run behind every lane, so the drums,\n  chords and tab line up to the music's own grid. They are kept per song, so later plays show them too.\n- **Chords named in full.** The band's chord rows read the whole chord, as players write it (Fm7, B♭sus4, E♭maj7,\n  A5), not only major or minor. Engine 0.2.44's chord reader is right far more often on a first play.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.162-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.163-dev.1",
+  "file": "sonata-0.15.163-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.163-dev.1/sonata-0.15.163-dev.1-x86_64.AppImage",
+  "sha512": "39911fc03cbaf965d1dfcf786e25c7914422d524200bf2b901069c6b66b9c2b68365ba07758896a06138f7e072c915968630a75ead4fa46f81b7fb9ff6ac55f9",
+  "size": 129386962,
+  "date": "2026-12-20T20:29:54Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.163-dev.1",
+  "notes": "### Added\n- **Learn.** The Studio's ⋯ menu has a new Learn item: This Song, This Album or Up Next. Sonata plays it through\n  once with your speakers silent and learns every song in it, as on a first play: words timed, notes, expression\n  and the whole band. Songs it already knows are skipped. The Studio says where it is (\"Learning this album: song\n  3 of 12\"), the menu item turns into Stop Learning while it runs, and a notification says when it's finished.\n  Your volume comes back as it was. Songs played by Learn aren't scrobbled to Last.fm or shown on Discord. Learn\n  needs look-ahead play running, and plays at normal speed so everything is heard at full quality.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.163-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
