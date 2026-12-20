@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.152-dev.1",
-  "file": "sonata-0.15.152-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.152-dev.1/sonata-0.15.152-dev.1-x86_64.AppImage",
-  "sha512": "5258ed06bc4bd3cd99fd466ea7ee6e8514ae06436c4316854942f7c17584bf2b63bbf4c24eff3c0e6f50265f286f9e82208df65d478f57b117912f165ba835b4",
-  "size": 129378358,
-  "date": "2026-12-20T18:22:56Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.152-dev.1",
-  "notes": "### Fixed\n- **A song with no lyrics shows its instruments.** 0.15.150 recorded the band of such a song, but the band only showed\n  its lanes beside notes or a pitch line, and a song without lyrics has neither. The lanes now show under the empty\n  staff as the song is heard.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.152-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.153-dev.1",
+  "file": "sonata-0.15.153-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.153-dev.1/sonata-0.15.153-dev.1-x86_64.AppImage",
+  "sha512": "3cac0dc19ebb07056a3ab82f3206a02f2de32067570ab452538547b300266c41179bdccf89ec8fd2f200ea425074f8992166f052c4d0cd0cb80c7a27c4f00d38",
+  "size": 129382560,
+  "date": "2026-12-20T18:38:00Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.153-dev.1",
+  "notes": "### Added\n- **Chord instruments show their chords.** A synth pad, strings or keys holding several notes at once showed them stacked\n  into a solid bar. They now show one block per chord with its name (D#m7, B5, F#), and a new block where the harmony\n  moves, the way a keyboard player reads it. A song in a sharp key is spelled with sharps; a long chord repeats its name\n  so the chord under the playhead is always named. Solo lines (a flute, a trumpet) stay as single notes.\n\n### Changed\n- **The band works out its tab and chords once per song**, not on every redraw while a song streams.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.153-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
