@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.139-dev.1",
-  "file": "sonata-0.15.139-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.139-dev.1/sonata-0.15.139-dev.1-x86_64.AppImage",
-  "sha512": "43ad9de6045e4fe179b6af06504d4d33f638ad80358d154bfbe33ef2ae1235df1a1c7f577570e811116f55f0c3e0966231ebbe6c18892b9a26b4a4b6988124bf",
-  "size": 129357971,
-  "date": "2026-12-20T05:48:07Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.139-dev.1",
-  "notes": "### Added\n- **Rhythm, Lead and Keys lanes under the bass** (engine 0.2.35). Rhythm shows the guitar's chords as named blocks\n  (G, Em, A♭5 for a power chord) as long as each is played; Lead shows its single-note lines and solos as bars by\n  pitch; Keys shows the piano's chords and melody. All cross the same hit line as the drums, bass and vocals, and come\n  to every song the same way the drums do.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.139-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.140-dev.1",
+  "file": "sonata-0.15.140-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.140-dev.1/sonata-0.15.140-dev.1-x86_64.AppImage",
+  "sha512": "ae4f643e16366734e821d256e493621451838185c9d4af67687570ea54c2a80c193eb5449d8735bfd31ce04eee75082e5b3c77482b47e53bca6cf9295ec74dfc",
+  "size": 129358002,
+  "date": "2026-12-20T14:45:55Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.140-dev.1",
+  "notes": "### Added\n- **Other lane** (engine 0.2.37): flute, horns, strings, sax: what is neither guitar nor piano, its lines and chords.\n\n### Changed\n- **The band shows only the instruments a song uses.** Each row (each drum, bass, Rhythm, Lead, Keys, Other) appears\n  only when the song has it, and the band's height follows; a solo guitar song is one row, a full band all of them.\n\n### Fixed\n- Power chords (A♭5) are kept with the song's chords (they were dropped when saved).\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.140-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
