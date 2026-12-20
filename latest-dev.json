@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.144-dev.1",
-  "file": "sonata-0.15.144-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.144-dev.1/sonata-0.15.144-dev.1-x86_64.AppImage",
-  "sha512": "702c85fcf94516998cc8d31f554a75a9b61d3b248c528573b62866f3299dd95eeb2991f94bc2c23b243ec654137c8f851357a9cf32d68dc2e79121c8b3739c44",
-  "size": 129366210,
-  "date": "2026-12-20T16:08:14Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.144-dev.1",
-  "notes": "### Changed\n- **Every band part's notes go to the row of the instrument playing them.** The separator's guitar and piano parts\n  carry whatever sounds like them: on an orchestra the cellos land in the guitar part and a horn in the piano part.\n  Now, when Sonata heard another instrument in a part at a note's time, that note and chord go to the instrument's\n  own row (Cello, French horn...), shared by the parts; a part's own kind (guitar; piano, organ, synth pad) stays in\n  its row. With engine 0.2.40 a part that is not playing no longer shows single notes made from other instruments'\n  leakage.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.144-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.145-dev.1",
+  "file": "sonata-0.15.145-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.145-dev.1/sonata-0.15.145-dev.1-x86_64.AppImage",
+  "sha512": "fe61a1b0d2aa397b541105b35d95d6753ab6f40e4187f5cd5c076e8085880ffe111d9db721cc320b8b0b292901797fb3184c347b8e55020030cab90a654e1048",
+  "size": 129370573,
+  "date": "2026-12-20T16:32:53Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.145-dev.1",
+  "notes": "### Added\n- **Every instrument of a song, in its own named row.** After a song plays to its end, Sonata writes the whole\n  recording out note by note, by instrument, in the background with engine 0.2.41: violin, viola, cello, French horn,\n  flute, timpani on a symphony; clean and distorted guitar, synth pad and bass on a rock song. The next time the song\n  plays, the band shows one row per instrument it really uses, named, crossing the same hit line as the drums. The\n  rows replace the estimated guitar, keys, other and bass rows; the drum lanes stay. Development builds.\n- It runs while you listen and pauses whenever the look-ahead falls behind, so word timing comes first.\n- Every song gets it, not only first plays: a song already learned is recorded to its end once more for its band.\n- The model is MuScriptor large, which you download yourself from Hugging Face (`model.safetensors` and\n  `config.json` into Downloads). Sonata copies it into the helper's models folder, checking its size and SHA-256.\n  Your downloaded files stay where they are.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.145-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
