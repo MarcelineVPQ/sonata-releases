@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.136-dev.1",
-  "file": "sonata-0.15.136-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.136-dev.1/sonata-0.15.136-dev.1-x86_64.AppImage",
-  "sha512": "498b0e4d76d637099de7f8b012313ff648140edcf4c223045c7319b8842e8873ae6c68d9c1c3482f0a594114c8e9f711522d9336ba3d86ddda4f3f14afe0d06a",
-  "size": 129353822,
-  "date": "2026-12-20T05:16:36Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.136-dev.1",
-  "notes": "### Fixed\n- **The bass lane was cut off.** The window the lanes scroll in was only as tall as the three drum lanes, so the bass\n  notes under them were hidden. It now holds all four lanes.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.136-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.137-dev.1",
+  "file": "sonata-0.15.137-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.137-dev.1/sonata-0.15.137-dev.1-x86_64.AppImage",
+  "sha512": "eb777973bc7082901d80ce3cc6a8df9ef5d85baa5af2682528617e5fc3bef13fd8059acfbe5878a810de25ee227300fc6ea2c11282766afe7e07fb21b87ad221",
+  "size": 129353753,
+  "date": "2026-12-20T05:19:19Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.137-dev.1",
+  "notes": "### Fixed\n- **The drum lanes' hit line sat left of the notes' playhead**, so a drum hit and the word sung with it crossed the\n  line at different places. The lanes' hit line now sits exactly under the staff's playhead: vocals and drums hit\n  the same line at the same moment.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.137-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
