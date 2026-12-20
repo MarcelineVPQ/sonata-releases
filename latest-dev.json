@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "version": "0.15.163-dev.1",
-  "file": "sonata-0.15.163-dev.1-x86_64.AppImage",
-  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.163-dev.1/sonata-0.15.163-dev.1-x86_64.AppImage",
-  "sha512": "39911fc03cbaf965d1dfcf786e25c7914422d524200bf2b901069c6b66b9c2b68365ba07758896a06138f7e072c915968630a75ead4fa46f81b7fb9ff6ac55f9",
-  "size": 129386962,
-  "date": "2026-12-20T20:29:54Z",
-  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.163-dev.1",
-  "notes": "### Added\n- **Learn.** The Studio's ⋯ menu has a new Learn item: This Song, This Album or Up Next. Sonata plays it through\n  once with your speakers silent and learns every song in it, as on a first play: words timed, notes, expression\n  and the whole band. Songs it already knows are skipped. The Studio says where it is (\"Learning this album: song\n  3 of 12\"), the menu item turns into Stop Learning while it runs, and a notification says when it's finished.\n  Your volume comes back as it was. Songs played by Learn aren't scrobbled to Last.fm or shown on Discord. Learn\n  needs look-ahead play running, and plays at normal speed so everything is heard at full quality.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.163-dev.1-source.tar.gz` in this release (GPL-3.0)."
+  "version": "0.15.164-dev.1",
+  "file": "sonata-0.15.164-dev.1-x86_64.AppImage",
+  "url": "https://github.com/MarcelineVPQ/sonata-releases/releases/download/v0.15.164-dev.1/sonata-0.15.164-dev.1-x86_64.AppImage",
+  "sha512": "8290bc1be1f42500a303eb0a48ca42561dd397a83a6430c1f58b56ab950e0fbf89fe4818f94f9efa354465b3ee71bb88ea62dadedfb91d1ad7ac307ee7d75360",
+  "size": 129386699,
+  "date": "2026-12-20T22:18:59Z",
+  "notes_url": "https://github.com/MarcelineVPQ/sonata-releases/releases/tag/v0.15.164-dev.1",
+  "notes": "### Fixed\n- **Learn → Up Next starts with the next song.** It replayed the song playing now first; it now goes straight to\n  the next one and learns the songs after it.\n\n\n**This is a development build**: newer than the stable release and less tested. Sonata offers it only with Settings -> Updates -> Update channel set to Development.\n\nSource: `sonata-0.15.164-dev.1-source.tar.gz` in this release (GPL-3.0)."
 }
